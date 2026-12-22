@@ -1,0 +1,11 @@
+export const provideArkTSObjects: (ability: Object, atManager: Object, locale: Object, pointer: Object, imeController: Object) => void;
+export const consumeWindowModeRequest: () => number;
+export const consumeWindowSizeRequest: () => number;
+export const consumeCursorRequest: () => number;
+export const getPointerLocation: () => Object;
+export const consumeSaveTransferRequest: () => number;
+export const reportSaveTransferResult: (result: number) => void;
+export const reportWindowMode: (fullscreen: boolean) => void;
+export const setAppAudible: (audible: boolean) => void;
+export const reportWindowState: (focused: boolean, minimized: boolean) => void;
+export const sendEscape: () => void;

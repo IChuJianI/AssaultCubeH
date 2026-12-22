@@ -1,0 +1,77 @@
+# AssaultCubeH 许可说明
+
+AssaultCubeH 是 AssaultCube 的非官方 HarmonyOS 社区移植版（作者：李晨，项目地址：<https://github.com/IChuJianI/AssaultCubeH>），与 Rabid Viper Productions 及 AssaultCube 团队无隶属关系，也未获其认可或授权。
+
+本仓库包含：
+
+- 上游 AssaultCube 1.3 源代码（`AC-master/`，含本移植版的平台适配修改）；
+- 上游 AssaultCube 1.3 运行时数据包 `entry/src/main/resources/rawfile/acdata.zip`（未修改）；
+- 本移植层原创代码（`entry/src/main/cpp/ohos/`、`entry/src/main/ets/` 等）；
+- 第三方开源组件与系统库（详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）。
+
+AssaultCube 源代码主要基于 Cube 引擎，按类 zlib 的开源许可证发布，全文见 `AC-master/source/README_CUBEENGINE.txt`；作者与许可说明见 `AC-master/source/README.txt`。`acdata.zip` 内 `packages/audio/weapon/ric1.ogg`、`ric2.ogg`、`ric3.ogg` 来自 OpenArena，按 GNU GPL v2 授权（见 `acdata.zip` 内 `docs/package_copyrights.txt`），对应源码/素材获取方式见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+---
+
+以下为 AssaultCube 官方许可页面的离线副本，应用内「许可证」页面链接的完整文本即指此页面。
+
+- 来源：<https://assault.cubers.net/docs/license.html>
+- 版权：© Rabid Viper Productions
+- 获取日期：2026-12-22
+- 说明：官方页面正文与文档以 Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported（<http://creativecommons.org/licenses/by-nc-sa/3.0/>）发布；以下为许可条款部分的离线副本，仅去除页面导航与广告，未改动条款文字。
+
+# Licensing information
+
+AssaultCube is developed by various people around the world. People that enjoy making this game together. All of these various people have been given the freedom to license their works in the way they wish. Because of this, licensing of AssaultCube is very specific.
+
+To find out more about the people that help make AssaultCube happen, take a look at the team: Rabid Viper Productions.
+
+For anything else, please check in your `./docs/package_copyrights.txt` file and any individual `*.txt` files or `*.cfg` files within AssaultCube to see if permission is granted to redistribute that data. If no permission is found, you MUST assume that the data is COPYRIGHT and you are NOT allowed to redistribute that data outside of an UNMODIFIED AssaultCube package(s).
+
+## The entire AssaultCube package
+
+AssaultCube is **FREEWARE**. By downloading the AssaultCube package(s) you agree that you may freely use and redistribute the AssaultCube package(s) **UNMODIFIED** (the AssaultCube package(s) can be originally found at <https://github.com/assaultcube/AC>) on any media, subject to the following licensing conditions:
+
+- AssaultCube is provided "as-is", without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of AssaultCube.
+- You **MAY NOT** use AssaultCube for **ANY** commercial purposes.
+- You may re-compress the AssaultCube package(s) using different archival formats (i.e. zip/tgz/rpm/deb/dmg). Any other changes beyond this, require **EXPLICIT** permission.
+- The origin of AssaultCube, or its package(s) must not be misrepresented. You must not claim that you created AssaultCube or any of the original AssaultCube package(s).
+- You must not modify AssaultCube for the purposes of gaining an unfair advantage over others and you must not redistribute these modifications in any form, including, but not limited to videos, text and software.
+
+**PLEASE NOTE:** This license is for the entire UNMODIFIED AssaultCube package(s). You may choose to disect, and use or redistribute, etc. pieces of AssaultCube, instead of the entire package(s) if you wish. HOWEVER, you must adhere to the license specified for that particular data. If no license is specified, you MUST assume that the data is COPYRIGHT and you are NOT allowed to redistribute that data outside of an UNMODIFIED AssaultCube package(s).
+
+## AssaultCube website and documentation
+
+Please note, that this ONLY applies to the parts of the site that can be found at <https://github.com/assaultcube/assaultcube.github.io>. Unless you can find a license stating otherwise, anything else from the website, that is not available on the links provided, should be assumed COPYRIGHT, meaning you are NOT allowed to redistribute/modify it.
+
+The content, code and images of the AssaultCube website and all documentation are licensed under "Attribution-NonCommercial-ShareAlike 3.0 Unported" Creative Commons (<http://creativecommons.org/licenses/by-nc-sa/3.0/>), with the additional clause, that you may not use the website/documentation to misrepresent the origin of AssaultCube, or claim that you created AssaultCube or any of the original AssaultCube package(s).
+
+This means you are free to share, copy, distribute, transmit and/or remix/adapt the work under the following conditions:
+
+- Attribution - You must attribute the work in the manner specified by the author or licensor (but not in any way that suggests that they endorse you or your use of the work).
+- Noncommercial - You may not use this work for commercial purposes.
+- Share Alike - If you alter, transform, or build upon this work, you may distribute the resulting work only under the same or similar license to this one.
+- Origin - You must not use the work(s) to misrepresent the origin of AssaultCube, or claim that you created AssaultCube or any of the original AssaultCube package(s).
+
+With the understanding that:
+
+- Waiver - Any of the above conditions can be waived if you get permission from the copyright holder.
+- Public Domain - Where the work or any of its elements is in the public domain under applicable law, that status is in no way affected by the license.
+- Other Rights - In no way are any of the following rights affected by the license:
+  1. Your fair dealing or fair use rights, or other applicable copyright exceptions and limitations;
+  2. The author's moral rights;
+  3. Rights other persons may have either in the work itself or in how the work is used, such as publicity or privacy rights.
+- Notice - For any reuse or distribution, you must make clear to others the license terms of this work. The best way to do this is with a link to this web page.
+
+## A specific file in the AssaultCube package
+
+Not every file is listed here, if you're unable to find the license for a specific file here, you'll need to look through the AssaultCube package carefully to see if you're able to find the license there. If no license is specified, you MUST assume that the data is COPYRIGHT and you are NOT allowed to redistribute that data outside of an UNMODIFIED AssaultCube package(s).
+
+For filenames in this list, the `./` means the base of the AssaultCube package. Where a `*` is shown, this is a wildcard, meaning every file in that directory is covered by the license.
+
+| Filename | Link to license |
+| --- | --- |
+| `./packages/audio/misc/pickup_armour.ogg` | `packages/audio/misc/pickup_armour.ogg_license.txt` |
+| `./packages/crosshairs/*` | `packages/crosshairs/license.txt` |
+
+© Copyright, Rabid Viper Productions
