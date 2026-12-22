@@ -74,4 +74,4 @@ AssaultCubeH 是 AssaultCube 的非官方社区移植版，与 Rabid Viper Produ
 
 ## 作者
 
-李晨 · [GitHub @IChuJianI](https://github.com/IChuJianI)
+李晨 · 3093376617@qq.com
